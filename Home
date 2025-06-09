@@ -1,0 +1,68 @@
+import React from 'react';
+import { Card, CardContent } from '@/components/ui/card';
+
+const CoreValues = () => {
+  const values = [
+    {
+      title: 'Location',
+      description: 'One of the core factors when it comes to buying property is the location. Shree Realty, being the top real estate company in Dharwad, location is one of the most important values of our company. Our dedicated land acquisition team conducts a brief survey along with our research team and ensures that our customers get the best value for money and make a wise investment.',
+      icon: '📍'
+    },
+    {
+      title: 'Customer Centric',
+      description: 'The entire team at Shree Realty, the most trusted real estate company in Dharwad is focussed on providing high quality service to all our customers. We deliver on all our promises and go above and beyond our customer\'s requirements and give them their dream property.',
+      icon: '👥'
+    },
+    {
+      title: 'Efficiently Designed Layouts',
+      description: 'Our architects at Shree Realty hold avid expertise in designing layouts that are spacious and are well-defined. We ensure that all our layouts are planned and designed to ensure our customers purchase the right plot that is affordable and perfect.',
+      icon: '📐'
+    },
+    {
+      title: 'Comprehensive Legal Support',
+      description: 'At Shree Realty, we strictly follow all the legal procedures and offer 100% transparency through the entire procedure. When you purchase a property, with Shree Realty the best real estate company in Hubli Dharwad, we analyse and verify all the necessary legal documents and government certifications for the last 30 years and ensure that you only purchase the right property.',
+      icon: '⚖️'
+    }
+  ];
+
+  return (
+    <section className="py-20 bg-white">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-16">
+          <h2 className="font-serif text-4xl md:text-5xl font-bold text-charcoal mb-4">
+            What We Excel At?
+          </h2>
+          <h3 className="text-2xl font-serif text-emerald mb-6">Our Core Values</h3>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            At Shree Realty, we believe in providing exceptional property solutions to our clients. 
+            Our core values reflect our commitment to excellence and customer satisfaction.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {values.map((value, index) => (
+            <Card 
+              key={index}
+              className="hover-lift group animate-fade-in-up border-0 shadow-lg"
+              style={{animationDelay: `${index * 0.1}s`}}
+            >
+              <CardContent className="p-8">
+                <div className="text-5xl mb-6 group-hover:scale-110 transition-transform duration-300 text-center">
+                  {value.icon}
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-charcoal mb-4 text-center">
+                  {value.title}
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  {value.description}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default CoreValues;

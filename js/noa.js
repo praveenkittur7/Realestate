@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { MODEL_URL, loadModel, buildDots } from './dots/build.js';
+import { loadBust, buildDots } from './dots/build.js';
 import { createBust, createLight, createDust, fitCamera, ease } from './dots/scene.js';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -136,7 +136,7 @@ function frame(now) {
 
 (async () => {
   try {
-    const gltf = await loadModel(MODEL_URL, setProgress);
+    const gltf = await loadBust(setProgress);
     const data = buildDots(gltf, 66000);
     bust = createBust(data, { dpr, ink: '#c9d4b8', blue: '#7fa8a3', cream: '#f0e5c8' });
     bust.userData.minX = data.minX;

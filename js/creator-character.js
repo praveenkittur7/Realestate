@@ -2,7 +2,7 @@
 // Scrolling into the section pulls the dots from a ring into the figure;
 // scrolling back out unwinds them again. The cursor is a light she follows.
 import * as THREE from 'three';
-import { MODEL_URL, loadModel, buildDots } from './dots/build.js';
+import { loadBust, buildDots } from './dots/build.js';
 import { createBust, createLight, createDust, fitCamera, ease } from './dots/scene.js';
 
 const stage = document.querySelector('[data-character]');
@@ -23,7 +23,7 @@ function init() {
   async function boot() {
     let data;
     try {
-      const gltf = await loadModel(MODEL_URL, (p) => {
+      const gltf = await loadBust((p) => {
         counter.textContent = String(Math.round(p * 100)).padStart(3, '0');
       });
       counter.textContent = '100';

@@ -7,6 +7,15 @@ import { MeshSurfaceSampler } from 'three/addons/math/MeshSurfaceSampler.js';
 export const MODEL_URL =
   'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261115_071021_742152ba-5554-4270-9dc5-286bcff36a1a.glb';
 
+// Used when the model host can't be reached (e.g. sandboxed previews):
+// a model.json (glTF JSON) or .glb placed next to index.html.
+export const FALLBACK_URL = new URL('../../model.json', import.meta.url).href;
+
+/** Load the bust, trying the fallback file if the main URL fails. */
+export function loadBust(onProgress) {
+  return loadModel(MODEL_URL, onProgress).catch(() => loadModel(FALLBACK_URL, onProgress));
+}
+
 export const PART = { BUST: 1, LEAF: 2, FRAME: 3, LENS: 4 };
 
 /** Stream the GLB so the loader can show true byte progress, then parse it. */
@@ -28,7 +37,28 @@ export async function loadModel(url, onProgress = () => {}) {
   let off = 0;
   for (const c of chunks) { buf.set(c, off); off += c.byteLength; }
   return new Promise((resolve, reject) =>
-    new GLTFLoader().parse(buf.buffer, '', resolve, reject));
+    new GLTFLoader().parse(toGlb(buf), '', resolve, reject));
+}
+
+// A glTF JSON file with its buffer embedded as a data URI is repacked as a
+// binary GLB in memory, so no data: URL has to be fetched.
+function toGlb(bytes) {
+  if (String.fromCharCode(...bytes.subarray(0, 4)) === 'glTF') return bytes.buffer;
+  const json = JSON.parse(new TextDecoder().decode(bytes));
+  const uri = json.buffers?.[0]?.uri || '';
+  if (!uri.startsWith('data:')) return bytes.buffer;
+  const bin = Uint8Array.from(atob(uri.slice(uri.indexOf(',') + 1)), (c) => c.charCodeAt(0));
+  delete json.buffers[0].uri;
+  let jb = new TextEncoder().encode(JSON.stringify(json));
+  const jl = (jb.length + 3) & ~3, bl = (bin.length + 3) & ~3;
+  const out = new Uint8Array(12 + 8 + jl + 8 + bl);
+  const dv = new DataView(out.buffer);
+  dv.setUint32(0, 0x46546c67, true); dv.setUint32(4, 2, true); dv.setUint32(8, out.length, true);
+  dv.setUint32(12, jl, true); dv.setUint32(16, 0x4e4f534a, true);
+  out.fill(0x20, 20, 20 + jl); out.set(jb, 20);
+  dv.setUint32(20 + jl, bl, true); dv.setUint32(24 + jl, 0x004e4942, true);
+  out.set(bin, 28 + jl);
+  return out.buffer;
 }
 
 function shuffle(a, rnd) {

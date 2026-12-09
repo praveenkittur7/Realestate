@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SketchBrand — UGC from India's sharpest college creators</title>
+  <meta name="claude:search" content="SketchBrand UGC agency landing page with scroll animations: masked word reveals, a pinned five-step story, a scroll-reactive logo marquee, a comparison table and a glowing 66,000-dot character that assembles as you scroll. Lime, black and off-white, bold grotesk type.">
+  <meta name="description" content="UGC from real college creators that feels native, scrolls slower and sells faster. Made for Instagram Reels, YouTube Shorts and Meta Ads.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- NAV -->
+  <header class="nav" data-nav>
+    <a class="brand" href="#top" aria-label="SketchBrand home">SKETCHBRAND</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#why">Why us</a>
+      <a href="#work">Our work</a>
+      <a href="#creators">For creators</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--outline btn--sm" href="#creators">Join as creator</a>
+      <a class="btn btn--dark btn--sm" href="#book">Get UGC</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 01 HERO -->
+    <section class="hero" data-hero>
+      <div class="hero__badges" data-reveal>
+        <span>Made for</span>
+        <span class="chip">Instagram Reels</span>
+        <span class="chip">YouTube Shorts</span>
+        <span class="chip">Meta Ads</span>
+      </div>
+      <h1 class="hero__title" data-split>
+        The internet doesn't trust brands. It <span class="hero__trust">trusts<span class="sticker sticker--lime" data-sticker>sketchbrand</span></span> 19-year-olds.
+      </h1>
+      <p class="hero__sub" data-reveal style="--d:.5s">So we built India's sharpest network of them. UGC from real college creators that feels native, scrolls slower and sells faster.</p>
+      <div class="hero__ctas" data-reveal style="--d:.6s">
+        <a class="btn btn--dark" href="#book" data-magnetic>I'm a brand — get UGC</a>
+        <a class="btn btn--lime" href="#creators" data-magnetic>I'm a creator — get paid</a>
+      </div>
+
+      <div class="hero__reels" data-reels>
+        <div class="reel reel--side reel--left" data-reel="-1"><div class="reel__screen"><span class="reel__label">UGC reel</span></div></div>
+        <div class="reel reel--main" data-reel="0">
+          <div class="reel__screen">
+            <span class="reel__play" aria-hidden="true"></span>
+            <span class="reel__label">Hero UGC reel (autoplay)</span>
+            <span class="reel__ui" aria-hidden="true"><i></i><i></i></span>
+          </div>
+          <div class="statchip"><b data-scramble>[XX%]</b><small>hook rate</small></div>
+        </div>
+        <div class="reel reel--side reel--right" data-reel="1"><div class="reel__screen"><span class="reel__label">UGC reel</span></div></div>
+      </div>
+    </section>
+
+    <!-- 02 TRUSTED BY -->
+    <section class="trusted band">
+      <h2 class="trusted__title" data-reveal>Brands that stopped guessing.</h2>
+      <div class="marquee" data-marquee>
+        <div class="marquee__track">
+          <span class="logo-chip">boAt</span><span class="logo-chip">Mamaearth</span><span class="logo-chip">CHEQ</span><span class="logo-chip">slice</span><span class="logo-chip">Tata 1mg</span><span class="logo-chip">[Brand logo]</span><span class="logo-chip">[Brand logo]</span><span class="logo-chip">[Brand logo]</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 BENEFITS -->
+    <section class="benefits wrap">
+      <p class="eyebrow" data-reveal>01 — Why UGC</p>
+      <h2 class="h2" data-split>Polished ads get scrolled. Honest ones get sold.</h2>
+      <p class="lede" data-reveal>Across Reels, Shorts and Meta, creator-made ads beat studio ads from the hook to the checkout.</p>
+
+      <div class="stats">
+        <article class="stat" data-reveal>
+          <p class="stat__k">CTR</p>
+          <p class="stat__v" data-scramble>[+XX%]</p>
+          <div class="bars"><span class="bar bar--lime" style="--w:.62"></span><span class="bar" style="--w:.36"></span></div>
+          <p class="stat__src">UGC vs brand-made ads · [Source]</p>
+        </article>
+        <article class="stat" data-reveal style="--d:.1s">
+          <p class="stat__k">CPA</p>
+          <p class="stat__v"><span data-scramble>[XX%]</span><br>lower</p>
+          <div class="bars"><span class="bar bar--lime" style="--w:.38"></span><span class="bar" style="--w:.56"></span></div>
+          <p class="stat__src">Cheaper customers, same budget · [Source]</p>
+        </article>
+        <article class="stat stat--dark stat--wide" data-reveal style="--d:.2s">
+          <p class="stat__k">Gen-Z trust</p>
+          <p class="stat__v stat__v--lime" data-scramble>[X in 10]</p>
+          <p class="stat__body">trust a creator's review over a brand's ad.</p>
+          <p class="stat__src">[Source]</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 HOW UGC BUILDS TRUST -->
+    <section class="story band" id="how" data-story>
+      <div class="story__pin">
+        <div class="wrap">
+          <p class="eyebrow" data-reveal>02 — How it works</p>
+          <h2 class="h2" data-split>Nobody believes your ad. Everybody believes their feed.</h2>
+          <div class="story__track" aria-hidden="true"><span data-story-bar></span></div>
+          <ol class="steps">
+            <li class="step" data-step><span class="step__n">Step 01</span><h3>Your brief</h3><p>You share the product. We turn it into hooks.</p></li>
+            <li class="step" data-step><span class="step__n">Step 02</span><h3>Campus creator</h3><p>Matched to a student your buyer already follows.</p></li>
+            <li class="step" data-step><span class="step__n">Step 03</span><h3>Honest take</h3><p>Real room, real voice, real reaction. Zero studio vibes.</p></li>
+            <li class="step" data-step><span class="step__n">Step 04</span><h3>Lands in the feed</h3><p>Looks like a friend's post. Gets watched like one.</p></li>
+            <li class="step step--final" data-step><span class="step__n">Step 05</span><h3>Add to cart</h3><p>Trust turns into checkout. That's the whole game.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 WHY SKETCHBRAND -->
+    <section class="why wrap" id="why">
+      <p class="eyebrow" data-reveal>03 — Why SketchBrand</p>
+      <h2 class="h2" data-split>Campus-born. Conversion-obsessed.</h2>
+      <span class="sticker sticker--orange sticker--inline" data-sticker>sketchbrand</span>
+      <div class="features">
+        <article class="feature" data-reveal><span class="feature__icon" aria-hidden="true">◎</span><h3>Creators your buyers follow</h3><p>College creators with 1K+ real followers, not stock faces.</p></article>
+        <article class="feature" data-reveal style="--d:.08s"><span class="feature__icon" aria-hidden="true">⚡</span><h3>Hook-first scripts</h3><p>Every script is built to win the first 3 seconds.</p></article>
+        <article class="feature" data-reveal style="--d:.16s"><span class="feature__icon" aria-hidden="true">↯</span><h3>Fast, ad-ready drops</h3><p>Raw files, edits and ad cuts in [X] days. Plug in and run.</p></article>
+        <article class="feature" data-reveal style="--d:.24s"><span class="feature__icon" aria-hidden="true">∞</span><h3>Volume without the vibe drop</h3><p>Fresh creatives every week so your ads never go stale.</p></article>
+      </div>
+    </section>
+
+    <!-- 06 NEW STANDARD -->
+    <section class="compare band">
+      <div class="wrap wrap--narrow">
+        <h2 class="h2 h2--center" data-split>Agencies give you content. We give you content that converts.</h2>
+        <div class="table" data-table role="table" aria-label="SketchBrand compared with a traditional agency and in-house">
+          <span class="table__hl" aria-hidden="true"></span>
+          <div class="tr th" role="row"><span role="columnheader"></span><span role="columnheader" class="us">SketchBrand</span><span role="columnheader">Traditional agency</span><span role="columnheader">DIY / in-house</span></div>
+          <div class="tr" role="row"><span role="cell">Real college creators</span><span role="cell" class="us">[X,XXX]+</span><span role="cell">Few</span><span role="cell">—</span></div>
+          <div class="tr" role="row"><span role="cell">Hook-first scripts</span><span role="cell" class="us">Yes</span><span role="cell">Sometimes</span><span role="cell">—</span></div>
+          <div class="tr" role="row"><span role="cell">Ad-ready cuts</span><span role="cell" class="us">Yes</span><span role="cell">Extra cost</span><span role="cell">—</span></div>
+          <div class="tr" role="row"><span role="cell">Fresh creatives every week</span><span role="cell" class="us">Yes</span><span role="cell">Slow</span><span role="cell">Burnout</span></div>
+          <div class="tr" role="row"><span role="cell">Turnaround</span><span role="cell" class="us">[X] days</span><span role="cell">Weeks</span><span role="cell">Whenever</span></div>
+          <div class="tr" role="row"><span role="cell">Cost</span><span role="cell" class="us">[YOUR PRICE]</span><span role="cell">₹₹₹₹</span><span role="cell">Your time</span></div>
+        </div>
+        <div class="center" data-reveal><a class="btn btn--dark" href="#book" data-magnetic>Try SketchBrand</a></div>
+      </div>
+    </section>
+
+    <!-- 07 REEL WALL + CASE STUDY -->
+    <section class="work wrap" id="work">
+      <p class="eyebrow" data-reveal>04 — Our work</p>
+      <h2 class="h2" data-split>Don't take our word for it. Take their reels.</h2>
+      <div class="wall">
+        <div class="reel reel--wall" data-parallax="0.06"><div class="reel__screen"><span class="reel__play" aria-hidden="true"></span><span class="reel__label">Reference reel 01</span></div></div>
+        <div class="reel reel--wall" data-parallax="-0.04"><div class="reel__screen"><span class="reel__play" aria-hidden="true"></span><span class="reel__label">Reference reel 02</span></div></div>
+        <div class="reel reel--wall" data-parallax="0.08"><div class="reel__screen"><span class="reel__play" aria-hidden="true"></span><span class="reel__label">Reference reel 03</span></div></div>
+        <div class="reel reel--wall" data-parallax="-0.02"><div class="reel__screen"><span class="reel__play" aria-hidden="true"></span><span class="reel__label">Reference reel 04</span></div></div>
+      </div>
+      <div class="case">
+        <figure class="case__quote" data-reveal>
+          <p class="case__logo">[Client brand logo]</p>
+          <blockquote>"[Client quote about results: what changed after running SketchBrand creators' ads.]"</blockquote>
+          <figcaption>[Name], [Role, Brand]</figcaption>
+        </figure>
+        <div class="case__nums">
+          <div class="case__num" data-reveal style="--d:.1s"><b data-scramble>[XX%]</b><span>boost in ROAS</span></div>
+          <div class="case__num case__num--lime" data-reveal style="--d:.2s"><b data-scramble>[XX%]</b><span>more sales in [X] weeks</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 FOR CREATORS — dot character -->
+    <section class="creators" id="creators" data-creators>
+      <div class="creators__grid wrap">
+        <div class="creators__copy">
+          <p class="eyebrow eyebrow--dark" data-reveal>05 — For creators</p>
+          <h2 class="h2 h2--light" data-split>1K followers? That's not a hobby anymore. <em>That's a paycheck.</em></h2>
+          <p class="lede lede--light" data-reveal>Get paid by brands you already use. Post from your hostel, your phone, your vibe. Your details stay private, always.</p>
+          <div class="creators__cta" data-reveal>
+            <a class="btn btn--lime btn--wide" href="#book" data-magnetic>Join as a creator</a>
+            <small>College students · 1,000+ followers · free to join</small>
+          </div>
+        </div>
+        <div class="creators__stage" data-character aria-hidden="true">
+          <div class="creators__loader"><span data-char-count>000</span><small>66,000 dots</small></div>
+          <p class="creators__hint">Move the light</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 FINAL CTA -->
+    <section class="final wrap" id="book">
+      <h2 class="final__title" data-scrub>Your competitors are already on our creators' feeds. Your move.</h2>
+      <div class="center" data-reveal><a class="btn btn--dark btn--lg" href="mailto:[your-email]" data-magnetic>Book a call</a></div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div>
+      <a class="brand brand--lg" href="#top">SKETCHBRAND</a>
+      <p>Campus-born. Conversion-obsessed. Bengaluru, India.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#how">How it works</a>
+      <a href="#creators">For creators</a>
+      <a href="#work">Our work</a>
+      <a href="mailto:[your-email]">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script type="module" src="js/creator-character.js"></script>
+</body>
+</html>
